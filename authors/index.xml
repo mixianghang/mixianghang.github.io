@@ -2,14 +2,14 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Authors | Xianghang (Scott) Mi</title>
-    <link>https://xianghang.me/authors/</link>
-      <atom:link href="https://xianghang.me/authors/index.xml" rel="self" type="application/rss+xml" />
+    <link>https://mixianghang.github.io/authors/</link>
+      <atom:link href="https://mixianghang.github.io/authors/index.xml" rel="self" type="application/rss+xml" />
     <description>Authors</description>
     <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Mon, 26 Jan 2026 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>https://xianghang.me/media/icon.gif</url>
+      <url>https://mixianghang.github.io/media/icon.gif</url>
       <title>Authors</title>
-      <link>https://xianghang.me/authors/</link>
+      <link>https://mixianghang.github.io/authors/</link>
     </image>
     
   </channel>

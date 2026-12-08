@@ -2,29 +2,29 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Authenticaiton | 糜相行 (Xianghang Mi)</title>
-    <link>https://xianghang.me/zh/tag/authenticaiton/</link>
-      <atom:link href="https://xianghang.me/zh/tag/authenticaiton/index.xml" rel="self" type="application/rss+xml" />
+    <link>https://mixianghang.github.io/zh/tag/authenticaiton/</link>
+      <atom:link href="https://mixianghang.github.io/zh/tag/authenticaiton/index.xml" rel="self" type="application/rss+xml" />
     <description>Authenticaiton</description>
     <generator>Wowchemy (https://wowchemy.com)</generator><language>zh-Hans</language><lastBuildDate>Sun, 13 Aug 2017 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>https://xianghang.me/media/icon.gif</url>
+      <url>https://mixianghang.github.io/media/icon.gif</url>
       <title>Authenticaiton</title>
-      <link>https://xianghang.me/zh/tag/authenticaiton/</link>
+      <link>https://mixianghang.github.io/zh/tag/authenticaiton/</link>
     </image>
     
     <item>
       <title>Picking Up My Tab: Understanding and Mitigating Synchronized Token Lifting and Spending in Mobile Payment</title>
-      <link>https://xianghang.me/zh/publication/security17_offline_payment/</link>
+      <link>https://mixianghang.github.io/zh/publication/security17_offline_payment/</link>
       <pubDate>Sun, 13 Aug 2017 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/zh/publication/security17_offline_payment/</guid>
+      <guid>https://mixianghang.github.io/zh/publication/security17_offline_payment/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Picking Up My Tab: Understanding and Mitigating Synchronized Token Lifting and Spending in Mobile Payment</title>
-      <link>https://xianghang.me/zh/publication_bak/security17_offline_payment/</link>
+      <link>https://mixianghang.github.io/zh/publication_bak/security17_offline_payment/</link>
       <pubDate>Sun, 13 Aug 2017 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/zh/publication_bak/security17_offline_payment/</guid>
+      <guid>https://mixianghang.github.io/zh/publication_bak/security17_offline_payment/</guid>
       <description></description>
     </item>
     

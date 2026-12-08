@@ -2,21 +2,21 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Xianghang (Scott) Mi</title>
-    <link>https://xianghang.me/</link>
-      <atom:link href="https://xianghang.me/index.xml" rel="self" type="application/rss+xml" />
+    <link>https://mixianghang.github.io/</link>
+      <atom:link href="https://mixianghang.github.io/index.xml" rel="self" type="application/rss+xml" />
     <description>Xianghang (Scott) Mi</description>
     <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Mon, 26 Jan 2026 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>https://xianghang.me/media/icon.gif</url>
+      <url>https://mixianghang.github.io/media/icon.gif</url>
       <title>Xianghang (Scott) Mi</title>
-      <link>https://xianghang.me/</link>
+      <link>https://mixianghang.github.io/</link>
     </image>
     
     <item>
       <title>Schedule</title>
-      <link>https://xianghang.me/courses/ustc_frontier_cybersecurity_2022fall/schedule/</link>
+      <link>https://mixianghang.github.io/courses/ustc_frontier_cybersecurity_2022fall/schedule/</link>
       <pubDate>Mon, 05 Sep 2022 00:00:00 +0100</pubDate>
-      <guid>https://xianghang.me/courses/ustc_frontier_cybersecurity_2022fall/schedule/</guid>
+      <guid>https://mixianghang.github.io/courses/ustc_frontier_cybersecurity_2022fall/schedule/</guid>
       <description>&lt;p&gt;Below is the tentative schedule for Fall 2022.&lt;/p&gt;
 &lt;table&gt;
 &lt;thead&gt;
@@ -125,9 +125,9 @@
     
     <item>
       <title>Schedule</title>
-      <link>https://xianghang.me/courses/2023spring_ustc_intro_cybersecurity/schedule/</link>
+      <link>https://mixianghang.github.io/courses/2023spring_ustc_intro_cybersecurity/schedule/</link>
       <pubDate>Sun, 05 May 2019 00:00:00 +0100</pubDate>
-      <guid>https://xianghang.me/courses/2023spring_ustc_intro_cybersecurity/schedule/</guid>
+      <guid>https://mixianghang.github.io/courses/2023spring_ustc_intro_cybersecurity/schedule/</guid>
       <description>&lt;p&gt;Below is the tentative schedule for Spring 2023.&lt;/p&gt;
 &lt;table&gt;
 &lt;thead&gt;
@@ -230,9 +230,9 @@
     
     <item>
       <title>Schedule</title>
-      <link>https://xianghang.me/courses/cse589/schedule/</link>
+      <link>https://mixianghang.github.io/courses/cse589/schedule/</link>
       <pubDate>Sun, 05 May 2019 00:00:00 +0100</pubDate>
-      <guid>https://xianghang.me/courses/cse589/schedule/</guid>
+      <guid>https://mixianghang.github.io/courses/cse589/schedule/</guid>
       <description>&lt;p&gt;Below is the tentative schedule for Spring 2021.&lt;/p&gt;
 &lt;table&gt;
 &lt;thead&gt;
@@ -455,9 +455,9 @@
     
     <item>
       <title>Schedule</title>
-      <link>https://xianghang.me/courses/ustc_intro_cybersecurity/schedule/</link>
+      <link>https://mixianghang.github.io/courses/ustc_intro_cybersecurity/schedule/</link>
       <pubDate>Sun, 05 May 2019 00:00:00 +0100</pubDate>
-      <guid>https://xianghang.me/courses/ustc_intro_cybersecurity/schedule/</guid>
+      <guid>https://mixianghang.github.io/courses/ustc_intro_cybersecurity/schedule/</guid>
       <description>&lt;p&gt;Below is the tentative schedule for Spring 2022.&lt;/p&gt;
 &lt;table&gt;
 &lt;thead&gt;
@@ -575,245 +575,245 @@
     
     <item>
       <title>Course Slides</title>
-      <link>https://xianghang.me/courses/2023spring_ustc_intro_cybersecurity/slides/</link>
+      <link>https://mixianghang.github.io/courses/2023spring_ustc_intro_cybersecurity/slides/</link>
       <pubDate>Sat, 05 Dec 2020 00:00:00 +0100</pubDate>
-      <guid>https://xianghang.me/courses/2023spring_ustc_intro_cybersecurity/slides/</guid>
+      <guid>https://mixianghang.github.io/courses/2023spring_ustc_intro_cybersecurity/slides/</guid>
       <description>&lt;p&gt;Available upon requests.&lt;/p&gt;
 </description>
     </item>
     
     <item>
       <title>Course Slides</title>
-      <link>https://xianghang.me/courses/cse589/slides/</link>
+      <link>https://mixianghang.github.io/courses/cse589/slides/</link>
       <pubDate>Sat, 05 Dec 2020 00:00:00 +0100</pubDate>
-      <guid>https://xianghang.me/courses/cse589/slides/</guid>
+      <guid>https://mixianghang.github.io/courses/cse589/slides/</guid>
       <description>&lt;p&gt;Available upon requests.&lt;/p&gt;
 </description>
     </item>
     
     <item>
       <title>Course Slides</title>
-      <link>https://xianghang.me/courses/ustc_frontier_cybersecurity_2022fall/slides/</link>
+      <link>https://mixianghang.github.io/courses/ustc_frontier_cybersecurity_2022fall/slides/</link>
       <pubDate>Sat, 05 Dec 2020 00:00:00 +0100</pubDate>
-      <guid>https://xianghang.me/courses/ustc_frontier_cybersecurity_2022fall/slides/</guid>
+      <guid>https://mixianghang.github.io/courses/ustc_frontier_cybersecurity_2022fall/slides/</guid>
       <description>&lt;p&gt;Available upon requests.&lt;/p&gt;
 </description>
     </item>
     
     <item>
       <title>Course Slides</title>
-      <link>https://xianghang.me/courses/ustc_intro_cybersecurity/slides/</link>
+      <link>https://mixianghang.github.io/courses/ustc_intro_cybersecurity/slides/</link>
       <pubDate>Sat, 05 Dec 2020 00:00:00 +0100</pubDate>
-      <guid>https://xianghang.me/courses/ustc_intro_cybersecurity/slides/</guid>
+      <guid>https://mixianghang.github.io/courses/ustc_intro_cybersecurity/slides/</guid>
       <description>&lt;p&gt;Available upon requests.&lt;/p&gt;
 </description>
     </item>
     
     <item>
       <title>ICL-EVADER: Zero-Query Black-Box Evasion Attacks on In-Context Learning and Their Defenses</title>
-      <link>https://xianghang.me/publication/2026-www/</link>
+      <link>https://mixianghang.github.io/publication/2026-www/</link>
       <pubDate>Mon, 26 Jan 2026 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/publication/2026-www/</guid>
+      <guid>https://mixianghang.github.io/publication/2026-www/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Okara: Detection and Attribution of TLS Man-in-the-Middle Vulnerabilities in Android Apps with Foundation Models</title>
-      <link>https://xianghang.me/publication/2026-acisp/</link>
+      <link>https://mixianghang.github.io/publication/2026-acisp/</link>
       <pubDate>Fri, 02 Jan 2026 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/publication/2026-acisp/</guid>
+      <guid>https://mixianghang.github.io/publication/2026-acisp/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Pepper: High-bandwidth and Scalable Anonymous Broadcast with Cryptographic Privacy</title>
-      <link>https://xianghang.me/publication/2026-ifipsec/</link>
+      <link>https://mixianghang.github.io/publication/2026-ifipsec/</link>
       <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/publication/2026-ifipsec/</guid>
+      <guid>https://mixianghang.github.io/publication/2026-ifipsec/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Port Forwarding Services Are Forwarding Security Risks</title>
-      <link>https://xianghang.me/publication/2025-eurosp/</link>
+      <link>https://mixianghang.github.io/publication/2025-eurosp/</link>
       <pubDate>Mon, 28 Apr 2025 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/publication/2025-eurosp/</guid>
+      <guid>https://mixianghang.github.io/publication/2025-eurosp/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Detecting and Understanding the Promotion of Illicit Goods and Services on Twitter</title>
-      <link>https://xianghang.me/publication/2025-www/</link>
+      <link>https://mixianghang.github.io/publication/2025-www/</link>
       <pubDate>Sat, 26 Apr 2025 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/publication/2025-www/</guid>
+      <guid>https://mixianghang.github.io/publication/2025-www/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Dissecting Open Edge Computing Platforms: Ecosystem, Usage, and Security Risks</title>
-      <link>https://xianghang.me/publication/2024-acsac/</link>
+      <link>https://mixianghang.github.io/publication/2024-acsac/</link>
       <pubDate>Tue, 20 Aug 2024 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/publication/2024-acsac/</guid>
+      <guid>https://mixianghang.github.io/publication/2024-acsac/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Command Hijacking on Voice-Controlled IoT in Amazon Alexa Platform</title>
-      <link>https://xianghang.me/publication/2024-asiaccs/</link>
+      <link>https://mixianghang.github.io/publication/2024-asiaccs/</link>
       <pubDate>Thu, 25 Jul 2024 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/publication/2024-asiaccs/</guid>
+      <guid>https://mixianghang.github.io/publication/2024-asiaccs/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Stealthy Peers: Understanding Security and Privacy Risks of Peer-Assisted Video Streaming</title>
-      <link>https://xianghang.me/publication/2024-dsn/</link>
+      <link>https://mixianghang.github.io/publication/2024-dsn/</link>
       <pubDate>Tue, 25 Jun 2024 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/publication/2024-dsn/</guid>
+      <guid>https://mixianghang.github.io/publication/2024-dsn/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Shining Light into the Tunnel: Understanding and Classifying Network Traffic of Residential Proxies</title>
-      <link>https://xianghang.me/publication/2024-arxiv-a/</link>
+      <link>https://mixianghang.github.io/publication/2024-arxiv-a/</link>
       <pubDate>Mon, 29 Apr 2024 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/publication/2024-arxiv-a/</guid>
+      <guid>https://mixianghang.github.io/publication/2024-arxiv-a/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Reflected Search Poisoning for Illicit Promotion</title>
-      <link>https://xianghang.me/publication/2024-arxiv-c/</link>
+      <link>https://mixianghang.github.io/publication/2024-arxiv-c/</link>
       <pubDate>Sat, 27 Apr 2024 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/publication/2024-arxiv-c/</guid>
+      <guid>https://mixianghang.github.io/publication/2024-arxiv-c/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Enabling Privacy-Preserving Cyber Threat Detection with Federated Learning</title>
-      <link>https://xianghang.me/publication/2024-arxiv-e/</link>
+      <link>https://mixianghang.github.io/publication/2024-arxiv-e/</link>
       <pubDate>Thu, 25 Apr 2024 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/publication/2024-arxiv-e/</guid>
+      <guid>https://mixianghang.github.io/publication/2024-arxiv-e/</guid>
       <description></description>
     </item>
     
     <item>
       <title>SpamDam: Towards Privacy-Preserving and Adversary-Resistant SMS Spam Detection</title>
-      <link>https://xianghang.me/publication/2024-arxiv-f/</link>
+      <link>https://mixianghang.github.io/publication/2024-arxiv-f/</link>
       <pubDate>Wed, 24 Apr 2024 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/publication/2024-arxiv-f/</guid>
+      <guid>https://mixianghang.github.io/publication/2024-arxiv-f/</guid>
       <description></description>
     </item>
     
     <item>
       <title>An Empirical Study of Storj DCS: Ecosystem, Performance, and Security</title>
-      <link>https://xianghang.me/publication/2023-iwqos/</link>
+      <link>https://mixianghang.github.io/publication/2023-iwqos/</link>
       <pubDate>Sun, 11 Jun 2023 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/publication/2023-iwqos/</guid>
+      <guid>https://mixianghang.github.io/publication/2023-iwqos/</guid>
       <description></description>
     </item>
     
     <item>
       <title>We have two papers accepted to appear in ACM CCS 2022.</title>
-      <link>https://xianghang.me/news/20220501_ccs_papers/</link>
+      <link>https://mixianghang.github.io/news/20220501_ccs_papers/</link>
       <pubDate>Sun, 01 May 2022 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/news/20220501_ccs_papers/</guid>
+      <guid>https://mixianghang.github.io/news/20220501_ccs_papers/</guid>
       <description></description>
     </item>
     
     <item>
       <title>An Extensive Study of Residential Proxies in China</title>
-      <link>https://xianghang.me/publication/ccs22_resip_china/</link>
+      <link>https://mixianghang.github.io/publication/ccs22_resip_china/</link>
       <pubDate>Mon, 11 Apr 2022 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/publication/ccs22_resip_china/</guid>
+      <guid>https://mixianghang.github.io/publication/ccs22_resip_china/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Clues in Tweets: Twitter-Guided Discovery and Analysis of SMS Spam</title>
-      <link>https://xianghang.me/publication/ccs22_sms_spam/</link>
+      <link>https://mixianghang.github.io/publication/ccs22_sms_spam/</link>
       <pubDate>Fri, 11 Mar 2022 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/publication/ccs22_sms_spam/</guid>
+      <guid>https://mixianghang.github.io/publication/ccs22_sms_spam/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Your Phone is My Proxy: Detecting and Understanding Mobile Proxy Networks</title>
-      <link>https://xianghang.me/publication/ndss21_mobile_proxy/</link>
+      <link>https://mixianghang.github.io/publication/ndss21_mobile_proxy/</link>
       <pubDate>Mon, 15 Feb 2021 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/publication/ndss21_mobile_proxy/</guid>
+      <guid>https://mixianghang.github.io/publication/ndss21_mobile_proxy/</guid>
       <description></description>
     </item>
     
     <item>
       <title>One work on mobile proxy networks got accepted to NDSS 2021.</title>
-      <link>https://xianghang.me/news/20201225_ndss21_accept/</link>
+      <link>https://mixianghang.github.io/news/20201225_ndss21_accept/</link>
       <pubDate>Fri, 25 Dec 2020 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/news/20201225_ndss21_accept/</guid>
+      <guid>https://mixianghang.github.io/news/20201225_ndss21_accept/</guid>
       <description></description>
     </item>
     
     <item>
       <title>I will join SUNY Buffalo as a tenure-track assistant professor.</title>
-      <link>https://xianghang.me/news/20200901_join_suny_buffalo/</link>
+      <link>https://mixianghang.github.io/news/20200901_join_suny_buffalo/</link>
       <pubDate>Wed, 15 Apr 2020 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/news/20200901_join_suny_buffalo/</guid>
+      <guid>https://mixianghang.github.io/news/20200901_join_suny_buffalo/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Best Paper Award of CSAW&#39;19 Applied Research Competition</title>
-      <link>https://xianghang.me/awards/20191115_csaw_award/</link>
+      <link>https://mixianghang.github.io/awards/20191115_csaw_award/</link>
       <pubDate>Fri, 15 Nov 2019 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/awards/20191115_csaw_award/</guid>
+      <guid>https://mixianghang.github.io/awards/20191115_csaw_award/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Our work on Voice Assistant platforms has won CSAW&#39;19 Best Paper Award (3rd Place, 3 out of 80)</title>
-      <link>https://xianghang.me/news/20191116_csaw_best_paper/</link>
+      <link>https://mixianghang.github.io/news/20191116_csaw_best_paper/</link>
       <pubDate>Fri, 15 Nov 2019 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/news/20191116_csaw_best_paper/</guid>
+      <guid>https://mixianghang.github.io/news/20191116_csaw_best_paper/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Our security paper on Voice Assistant platforms has entered the finalist of CSAW&#39;19 Applied Research Competition</title>
-      <link>https://xianghang.me/news/20191015_csaw_finalist/</link>
+      <link>https://mixianghang.github.io/news/20191015_csaw_finalist/</link>
       <pubDate>Tue, 15 Oct 2019 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/news/20191015_csaw_finalist/</guid>
+      <guid>https://mixianghang.github.io/news/20191015_csaw_finalist/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Understanding iOS-based Crowdturfing Through Hidden UI Analysis</title>
-      <link>https://xianghang.me/publication/security19_crowdturfing/</link>
+      <link>https://mixianghang.github.io/publication/security19_crowdturfing/</link>
       <pubDate>Tue, 13 Aug 2019 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/publication/security19_crowdturfing/</guid>
+      <guid>https://mixianghang.github.io/publication/security19_crowdturfing/</guid>
       <description></description>
     </item>
     
     <item>
       <title>I joined Facebook as Research Scientist</title>
-      <link>https://xianghang.me/news/20190610_join_fb/</link>
+      <link>https://mixianghang.github.io/news/20190610_join_fb/</link>
       <pubDate>Mon, 10 Jun 2019 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/news/20190610_join_fb/</guid>
+      <guid>https://mixianghang.github.io/news/20190610_join_fb/</guid>
       <description></description>
     </item>
     
     <item>
       <title>I presented two papers on Oakland&#39;19</title>
-      <link>https://xianghang.me/news/20190520_present_sp_papers/</link>
+      <link>https://mixianghang.github.io/news/20190520_present_sp_papers/</link>
       <pubDate>Sat, 25 May 2019 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/news/20190520_present_sp_papers/</guid>
+      <guid>https://mixianghang.github.io/news/20190520_present_sp_papers/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Resident Evil: Understanding Residential IP Proxy as a Dark Service</title>
-      <link>https://xianghang.me/publication/resi_sp/</link>
+      <link>https://mixianghang.github.io/publication/resi_sp/</link>
       <pubDate>Mon, 20 May 2019 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/publication/resi_sp/</guid>
+      <guid>https://mixianghang.github.io/publication/resi_sp/</guid>
       <description>
 &lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;
   &lt;iframe src=&#34;https://www.youtube.com/embed/gu_Rb4Tz30g&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; allowfullscreen title=&#34;YouTube Video&#34;&gt;&lt;/iframe&gt;
@@ -824,9 +824,9 @@
     
     <item>
       <title>Dangerous skills: Understanding and mitigating security risks of voice-controlled third-party functions on virtual personal assistant systems</title>
-      <link>https://xianghang.me/publication/voice_assistant_sp/</link>
+      <link>https://mixianghang.github.io/publication/voice_assistant_sp/</link>
       <pubDate>Sun, 19 May 2019 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/publication/voice_assistant_sp/</guid>
+      <guid>https://mixianghang.github.io/publication/voice_assistant_sp/</guid>
       <description>
 &lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;
   &lt;iframe src=&#34;https://www.youtube.com/embed/evdJzdnks2U&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; allowfullscreen title=&#34;YouTube Video&#34;&gt;&lt;/iframe&gt;
@@ -837,57 +837,57 @@
     
     <item>
       <title>NDSS Distinguished Paper Award 2019</title>
-      <link>https://xianghang.me/awards/20190201_ndss_paper_award/</link>
+      <link>https://mixianghang.github.io/awards/20190201_ndss_paper_award/</link>
       <pubDate>Fri, 01 Mar 2019 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/awards/20190201_ndss_paper_award/</guid>
+      <guid>https://mixianghang.github.io/awards/20190201_ndss_paper_award/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Our paper on malicious domain takedowns won NDSS Distinguished Paper Award</title>
-      <link>https://xianghang.me/news/20190201_ndss_paper_award/</link>
+      <link>https://mixianghang.github.io/news/20190201_ndss_paper_award/</link>
       <pubDate>Fri, 01 Mar 2019 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/news/20190201_ndss_paper_award/</guid>
+      <guid>https://mixianghang.github.io/news/20190201_ndss_paper_award/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Cracking the Wall of Confinement: Understanding and Analyzing Malicious Domain Take-downs</title>
-      <link>https://xianghang.me/publication/ndss19_domain_takedown/</link>
+      <link>https://mixianghang.github.io/publication/ndss19_domain_takedown/</link>
       <pubDate>Mon, 25 Feb 2019 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/publication/ndss19_domain_takedown/</guid>
+      <guid>https://mixianghang.github.io/publication/ndss19_domain_takedown/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Game of Missuggestions: Semantic Analysis of Search-Autocomplete Manipulations</title>
-      <link>https://xianghang.me/publication/ndss18_search_autocomplete/</link>
+      <link>https://mixianghang.github.io/publication/ndss18_search_autocomplete/</link>
       <pubDate>Sun, 25 Feb 2018 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/publication/ndss18_search_autocomplete/</guid>
+      <guid>https://mixianghang.github.io/publication/ndss18_search_autocomplete/</guid>
       <description></description>
     </item>
     
     <item>
       <title>An Empirical Characterization of IFTTT: Ecosystem, Usage, and Performance</title>
-      <link>https://xianghang.me/publication/imc17_ifttt/</link>
+      <link>https://mixianghang.github.io/publication/imc17_ifttt/</link>
       <pubDate>Wed, 01 Nov 2017 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/publication/imc17_ifttt/</guid>
+      <guid>https://mixianghang.github.io/publication/imc17_ifttt/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Picking Up My Tab: Understanding and Mitigating Synchronized Token Lifting and Spending in Mobile Payment</title>
-      <link>https://xianghang.me/publication/security17_offline_payment/</link>
+      <link>https://mixianghang.github.io/publication/security17_offline_payment/</link>
       <pubDate>Sun, 13 Aug 2017 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/publication/security17_offline_payment/</guid>
+      <guid>https://mixianghang.github.io/publication/security17_offline_payment/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Under the shadow of sunshine: Understanding and detecting bulletproof hosting on legitimate service pr ovider networks</title>
-      <link>https://xianghang.me/publication/sp17_bulletproof_hosting/</link>
+      <link>https://mixianghang.github.io/publication/sp17_bulletproof_hosting/</link>
       <pubDate>Sat, 20 May 2017 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/publication/sp17_bulletproof_hosting/</guid>
+      <guid>https://mixianghang.github.io/publication/sp17_bulletproof_hosting/</guid>
       <description>
 &lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;
   &lt;iframe src=&#34;https://www.youtube.com/embed/6WF8casarZU&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; allowfullscreen title=&#34;YouTube Video&#34;&gt;&lt;/iframe&gt;
@@ -898,27 +898,27 @@
     
     <item>
       <title>Understanding iot security through the data crystal ball: Where we are now and where we are going to be</title>
-      <link>https://xianghang.me/publication/arxiv17_iot_sok/</link>
+      <link>https://mixianghang.github.io/publication/arxiv17_iot_sok/</link>
       <pubDate>Thu, 20 Apr 2017 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/publication/arxiv17_iot_sok/</guid>
+      <guid>https://mixianghang.github.io/publication/arxiv17_iot_sok/</guid>
       <description></description>
     </item>
     
     <item>
       <title>SMig: Stream Migration Extension For HTTP/2</title>
-      <link>https://xianghang.me/publication/conext16_http2/</link>
+      <link>https://mixianghang.github.io/publication/conext16_http2/</link>
       <pubDate>Thu, 01 Dec 2016 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/publication/conext16_http2/</guid>
+      <guid>https://mixianghang.github.io/publication/conext16_http2/</guid>
       <description></description>
     </item>
     
     <item>
       <title></title>
-      <link>https://xianghang.me/includes/publication-summary/</link>
+      <link>https://mixianghang.github.io/includes/publication-summary/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/includes/publication-summary/</guid>
-      <description>&lt;p&gt;&lt;strong&gt;Summary:&lt;/strong&gt; My research has led to &lt;a href=&#34;https://xianghang.me/datasets/&#34;&gt;datasets and tools&lt;/a&gt; released to the public, along with tens of publications in well-recognized security venues, e.g.,  IEEE Security &amp;amp; Privacy, USENIX Security, CCS, NDSS, IMC, CoNEXT, DSN, ACSAC, AsiaCCS,  etc. Most publications can be grouped by the following research topics:&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;The security of AI agents (e.g., voice assistants)&lt;/strong&gt;: &lt;a href=&#34;https://xianghang.me/publication/imc17_ifttt/&#34;&gt;[IMC&#39;17]&lt;/a&gt; &lt;a href=&#34;publication/voice_assistant_sp/&#34;&gt;[SP&#39;19-b]&lt;/a&gt; &lt;a href=&#34;publication/2024-asiaccs&#34;&gt;[AsiaCCS&#39;24]&lt;/a&gt; &lt;a href=&#34;publication/2026-www&#34;&gt;[WWW&#39;26]&lt;/a&gt;&lt;/p&gt;
+      <guid>https://mixianghang.github.io/includes/publication-summary/</guid>
+      <description>&lt;p&gt;&lt;strong&gt;Summary:&lt;/strong&gt; My research has led to &lt;a href=&#34;https://mixianghang.github.io/datasets/&#34;&gt;datasets and tools&lt;/a&gt; released to the public, along with tens of publications in well-recognized security venues, e.g.,  IEEE Security &amp;amp; Privacy, USENIX Security, CCS, NDSS, IMC, CoNEXT, DSN, ACSAC, AsiaCCS,  etc. Most publications can be grouped by the following research topics:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;The security of AI agents (e.g., voice assistants)&lt;/strong&gt;: &lt;a href=&#34;https://mixianghang.github.io/publication/imc17_ifttt/&#34;&gt;[IMC&#39;17]&lt;/a&gt; &lt;a href=&#34;publication/voice_assistant_sp/&#34;&gt;[SP&#39;19-b]&lt;/a&gt; &lt;a href=&#34;publication/2024-asiaccs&#34;&gt;[AsiaCCS&#39;24]&lt;/a&gt; &lt;a href=&#34;publication/2026-www&#34;&gt;[WWW&#39;26]&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Residential proxies, reverse proxies, and anonymity&lt;/strong&gt;: &lt;a href=&#34;publication/resi_sp/&#34;&gt;[SP&#39;19-a]&lt;/a&gt; &lt;a href=&#34;publication/ndss21_mobile_proxy/&#34;&gt;[NDSS&#39;21]&lt;/a&gt; &lt;a href=&#34;publication/ccs22_resip_china/&#34;&gt;[CCS&#39;22-a]&lt;/a&gt; &lt;a href=&#34;publication/2024-arxiv-a/&#34;&gt;[arXiv&#39;24-a]&lt;/a&gt; &lt;a href=&#34;publication/2025-eurosp/&#34;&gt;[EuroSP&#39;25]&lt;/a&gt; &lt;a href=&#34;publication/2026-ifipsec&#34;&gt;[IFIPSEC&#39;26]&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;The security of decentralized network infrastructures&lt;/strong&gt;: &lt;a href=&#34;publication/2023-iwqos/&#34;&gt;[IWQoS&#39;23]&lt;/a&gt; &lt;a href=&#34;publication/2024-dsn&#34;&gt;[DSN&#39;24]&lt;/a&gt; &lt;a href=&#34;publication/2024-acsac&#34;&gt;[ACSAC&#39;24]&lt;/a&gt; &lt;a href=&#34;publication/2026-acisp&#34;&gt;[ACISP&#39;26]&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Detection and measurement of online abuse and cybercrime&lt;/strong&gt;: &lt;a href=&#34;publication/sp17_bulletproof_hosting/&#34;&gt;[SP&#39;17]&lt;/a&gt; &lt;a href=&#34;publication/ndss18_search_autocomplete/&#34;&gt;[NDSS&#39;18]&lt;/a&gt;  &lt;a href=&#34;publication/ndss19_domain_takedown&#34;&gt;[NDSS&#39;19]&lt;/a&gt; &lt;a href=&#34;publication/security19_crowdturfing&#34;&gt;[Security&#39;19]&lt;/a&gt; &lt;a href=&#34;publication/ccs22_sms_spam&#34;&gt;[CCS&#39;22-b]&lt;/a&gt;  &lt;a href=&#34;publication/2025-www/&#34;&gt;[WWW&#39;25]&lt;/a&gt;&lt;/p&gt;

@@ -2,29 +2,29 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Blackhat SEO | 糜相行 (Xianghang Mi)</title>
-    <link>https://xianghang.me/zh/tag/blackhat-seo/</link>
-      <atom:link href="https://xianghang.me/zh/tag/blackhat-seo/index.xml" rel="self" type="application/rss+xml" />
+    <link>https://mixianghang.github.io/zh/tag/blackhat-seo/</link>
+      <atom:link href="https://mixianghang.github.io/zh/tag/blackhat-seo/index.xml" rel="self" type="application/rss+xml" />
     <description>Blackhat SEO</description>
     <generator>Wowchemy (https://wowchemy.com)</generator><language>zh-Hans</language><lastBuildDate>Sun, 25 Feb 2018 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>https://xianghang.me/media/icon.gif</url>
+      <url>https://mixianghang.github.io/media/icon.gif</url>
       <title>Blackhat SEO</title>
-      <link>https://xianghang.me/zh/tag/blackhat-seo/</link>
+      <link>https://mixianghang.github.io/zh/tag/blackhat-seo/</link>
     </image>
     
     <item>
       <title>Game of Missuggestions: Semantic Analysis of Search-Autocomplete Manipulations</title>
-      <link>https://xianghang.me/zh/publication/ndss18_search_autocomplete/</link>
+      <link>https://mixianghang.github.io/zh/publication/ndss18_search_autocomplete/</link>
       <pubDate>Sun, 25 Feb 2018 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/zh/publication/ndss18_search_autocomplete/</guid>
+      <guid>https://mixianghang.github.io/zh/publication/ndss18_search_autocomplete/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Game of Missuggestions: Semantic Analysis of Search-Autocomplete Manipulations</title>
-      <link>https://xianghang.me/zh/publication_bak/ndss18_search_autocomplete/</link>
+      <link>https://mixianghang.github.io/zh/publication_bak/ndss18_search_autocomplete/</link>
       <pubDate>Sun, 25 Feb 2018 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/zh/publication_bak/ndss18_search_autocomplete/</guid>
+      <guid>https://mixianghang.github.io/zh/publication_bak/ndss18_search_autocomplete/</guid>
       <description></description>
     </item>
     

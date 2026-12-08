@@ -2,29 +2,29 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Security of CDN | Xianghang (Scott) Mi</title>
-    <link>https://xianghang.me/tag/security-of-cdn/</link>
-      <atom:link href="https://xianghang.me/tag/security-of-cdn/index.xml" rel="self" type="application/rss+xml" />
+    <link>https://mixianghang.github.io/tag/security-of-cdn/</link>
+      <atom:link href="https://mixianghang.github.io/tag/security-of-cdn/index.xml" rel="self" type="application/rss+xml" />
     <description>Security of CDN</description>
     <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Tue, 20 Aug 2024 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>https://xianghang.me/media/icon.gif</url>
+      <url>https://mixianghang.github.io/media/icon.gif</url>
       <title>Security of CDN</title>
-      <link>https://xianghang.me/tag/security-of-cdn/</link>
+      <link>https://mixianghang.github.io/tag/security-of-cdn/</link>
     </image>
     
     <item>
       <title>Dissecting Open Edge Computing Platforms: Ecosystem, Usage, and Security Risks</title>
-      <link>https://xianghang.me/publication/2024-acsac/</link>
+      <link>https://mixianghang.github.io/publication/2024-acsac/</link>
       <pubDate>Tue, 20 Aug 2024 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/publication/2024-acsac/</guid>
+      <guid>https://mixianghang.github.io/publication/2024-acsac/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Stealthy Peers: Understanding Security and Privacy Risks of Peer-Assisted Video Streaming</title>
-      <link>https://xianghang.me/publication/2024-dsn/</link>
+      <link>https://mixianghang.github.io/publication/2024-dsn/</link>
       <pubDate>Tue, 25 Jun 2024 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/publication/2024-dsn/</guid>
+      <guid>https://mixianghang.github.io/publication/2024-dsn/</guid>
       <description></description>
     </item>
     

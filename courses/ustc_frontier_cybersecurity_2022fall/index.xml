@@ -2,21 +2,21 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>The Frontier of Cybersecurity Research, Fall 2022, USTC | Xianghang (Scott) Mi</title>
-    <link>https://xianghang.me/courses/ustc_frontier_cybersecurity_2022fall/</link>
-      <atom:link href="https://xianghang.me/courses/ustc_frontier_cybersecurity_2022fall/index.xml" rel="self" type="application/rss+xml" />
+    <link>https://mixianghang.github.io/courses/ustc_frontier_cybersecurity_2022fall/</link>
+      <atom:link href="https://mixianghang.github.io/courses/ustc_frontier_cybersecurity_2022fall/index.xml" rel="self" type="application/rss+xml" />
     <description>The Frontier of Cybersecurity Research, Fall 2022, USTC</description>
     <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Wed, 24 Aug 2022 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>https://xianghang.me/media/icon.gif</url>
+      <url>https://mixianghang.github.io/media/icon.gif</url>
       <title>The Frontier of Cybersecurity Research, Fall 2022, USTC</title>
-      <link>https://xianghang.me/courses/ustc_frontier_cybersecurity_2022fall/</link>
+      <link>https://mixianghang.github.io/courses/ustc_frontier_cybersecurity_2022fall/</link>
     </image>
     
     <item>
       <title>Schedule</title>
-      <link>https://xianghang.me/courses/ustc_frontier_cybersecurity_2022fall/schedule/</link>
+      <link>https://mixianghang.github.io/courses/ustc_frontier_cybersecurity_2022fall/schedule/</link>
       <pubDate>Mon, 05 Sep 2022 00:00:00 +0100</pubDate>
-      <guid>https://xianghang.me/courses/ustc_frontier_cybersecurity_2022fall/schedule/</guid>
+      <guid>https://mixianghang.github.io/courses/ustc_frontier_cybersecurity_2022fall/schedule/</guid>
       <description>&lt;p&gt;Below is the tentative schedule for Fall 2022.&lt;/p&gt;
 &lt;table&gt;
 &lt;thead&gt;
@@ -125,9 +125,9 @@
     
     <item>
       <title>Course Slides</title>
-      <link>https://xianghang.me/courses/ustc_frontier_cybersecurity_2022fall/slides/</link>
+      <link>https://mixianghang.github.io/courses/ustc_frontier_cybersecurity_2022fall/slides/</link>
       <pubDate>Sat, 05 Dec 2020 00:00:00 +0100</pubDate>
-      <guid>https://xianghang.me/courses/ustc_frontier_cybersecurity_2022fall/slides/</guid>
+      <guid>https://mixianghang.github.io/courses/ustc_frontier_cybersecurity_2022fall/slides/</guid>
       <description>&lt;p&gt;Available upon requests.&lt;/p&gt;
 </description>
     </item>

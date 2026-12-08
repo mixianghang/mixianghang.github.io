@@ -2,21 +2,21 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Baojun Liu | Xianghang (Scott) Mi</title>
-    <link>https://xianghang.me/authors/baojun-liu/</link>
-      <atom:link href="https://xianghang.me/authors/baojun-liu/index.xml" rel="self" type="application/rss+xml" />
+    <link>https://mixianghang.github.io/authors/baojun-liu/</link>
+      <atom:link href="https://mixianghang.github.io/authors/baojun-liu/index.xml" rel="self" type="application/rss+xml" />
     <description>Baojun Liu</description>
     <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Mon, 20 May 2019 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>https://xianghang.me/media/icon.gif</url>
+      <url>https://mixianghang.github.io/media/icon.gif</url>
       <title>Baojun Liu</title>
-      <link>https://xianghang.me/authors/baojun-liu/</link>
+      <link>https://mixianghang.github.io/authors/baojun-liu/</link>
     </image>
     
     <item>
       <title>Resident Evil: Understanding Residential IP Proxy as a Dark Service</title>
-      <link>https://xianghang.me/publication/resi_sp/</link>
+      <link>https://mixianghang.github.io/publication/resi_sp/</link>
       <pubDate>Mon, 20 May 2019 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/publication/resi_sp/</guid>
+      <guid>https://mixianghang.github.io/publication/resi_sp/</guid>
       <description>
 &lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;
   &lt;iframe src=&#34;https://www.youtube.com/embed/gu_Rb4Tz30g&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; allowfullscreen title=&#34;YouTube Video&#34;&gt;&lt;/iframe&gt;
@@ -27,9 +27,9 @@
     
     <item>
       <title>Cracking the Wall of Confinement: Understanding and Analyzing Malicious Domain Take-downs</title>
-      <link>https://xianghang.me/publication/ndss19_domain_takedown/</link>
+      <link>https://mixianghang.github.io/publication/ndss19_domain_takedown/</link>
       <pubDate>Mon, 25 Feb 2019 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/publication/ndss19_domain_takedown/</guid>
+      <guid>https://mixianghang.github.io/publication/ndss19_domain_takedown/</guid>
       <description></description>
     </item>
     

@@ -2,29 +2,29 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Yu Bi* | Xianghang (Scott) Mi</title>
-    <link>https://xianghang.me/authors/yu-bi/</link>
-      <atom:link href="https://xianghang.me/authors/yu-bi/index.xml" rel="self" type="application/rss+xml" />
+    <link>https://mixianghang.github.io/authors/yu-bi/</link>
+      <atom:link href="https://mixianghang.github.io/authors/yu-bi/index.xml" rel="self" type="application/rss+xml" />
     <description>Yu Bi*</description>
     <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Tue, 20 Aug 2024 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>https://xianghang.me/media/icon.gif</url>
+      <url>https://mixianghang.github.io/media/icon.gif</url>
       <title>Yu Bi*</title>
-      <link>https://xianghang.me/authors/yu-bi/</link>
+      <link>https://mixianghang.github.io/authors/yu-bi/</link>
     </image>
     
     <item>
       <title>Dissecting Open Edge Computing Platforms: Ecosystem, Usage, and Security Risks</title>
-      <link>https://xianghang.me/publication/2024-acsac/</link>
+      <link>https://mixianghang.github.io/publication/2024-acsac/</link>
       <pubDate>Tue, 20 Aug 2024 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/publication/2024-acsac/</guid>
+      <guid>https://mixianghang.github.io/publication/2024-acsac/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Enabling Privacy-Preserving Cyber Threat Detection with Federated Learning</title>
-      <link>https://xianghang.me/publication/2024-arxiv-e/</link>
+      <link>https://mixianghang.github.io/publication/2024-arxiv-e/</link>
       <pubDate>Thu, 25 Apr 2024 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/publication/2024-arxiv-e/</guid>
+      <guid>https://mixianghang.github.io/publication/2024-arxiv-e/</guid>
       <description></description>
     </item>
     

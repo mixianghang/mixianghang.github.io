@@ -2,21 +2,21 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Wenrui Diao | Xianghang (Scott) Mi</title>
-    <link>https://xianghang.me/authors/wenrui-diao/</link>
-      <atom:link href="https://xianghang.me/authors/wenrui-diao/index.xml" rel="self" type="application/rss+xml" />
+    <link>https://mixianghang.github.io/authors/wenrui-diao/</link>
+      <atom:link href="https://mixianghang.github.io/authors/wenrui-diao/index.xml" rel="self" type="application/rss+xml" />
     <description>Wenrui Diao</description>
     <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Thu, 20 Apr 2017 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>https://xianghang.me/media/icon.gif</url>
+      <url>https://mixianghang.github.io/media/icon.gif</url>
       <title>Wenrui Diao</title>
-      <link>https://xianghang.me/authors/wenrui-diao/</link>
+      <link>https://mixianghang.github.io/authors/wenrui-diao/</link>
     </image>
     
     <item>
       <title>Understanding iot security through the data crystal ball: Where we are now and where we are going to be</title>
-      <link>https://xianghang.me/publication/arxiv17_iot_sok/</link>
+      <link>https://mixianghang.github.io/publication/arxiv17_iot_sok/</link>
       <pubDate>Thu, 20 Apr 2017 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/publication/arxiv17_iot_sok/</guid>
+      <guid>https://mixianghang.github.io/publication/arxiv17_iot_sok/</guid>
       <description></description>
     </item>
     

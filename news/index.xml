@@ -2,77 +2,77 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>News | Xianghang (Scott) Mi</title>
-    <link>https://xianghang.me/news/</link>
-      <atom:link href="https://xianghang.me/news/index.xml" rel="self" type="application/rss+xml" />
+    <link>https://mixianghang.github.io/news/</link>
+      <atom:link href="https://mixianghang.github.io/news/index.xml" rel="self" type="application/rss+xml" />
     <description>News</description>
     <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Sun, 01 May 2022 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>https://xianghang.me/media/icon.gif</url>
+      <url>https://mixianghang.github.io/media/icon.gif</url>
       <title>News</title>
-      <link>https://xianghang.me/news/</link>
+      <link>https://mixianghang.github.io/news/</link>
     </image>
     
     <item>
       <title>We have two papers accepted to appear in ACM CCS 2022.</title>
-      <link>https://xianghang.me/news/20220501_ccs_papers/</link>
+      <link>https://mixianghang.github.io/news/20220501_ccs_papers/</link>
       <pubDate>Sun, 01 May 2022 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/news/20220501_ccs_papers/</guid>
+      <guid>https://mixianghang.github.io/news/20220501_ccs_papers/</guid>
       <description></description>
     </item>
     
     <item>
       <title>One work on mobile proxy networks got accepted to NDSS 2021.</title>
-      <link>https://xianghang.me/news/20201225_ndss21_accept/</link>
+      <link>https://mixianghang.github.io/news/20201225_ndss21_accept/</link>
       <pubDate>Fri, 25 Dec 2020 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/news/20201225_ndss21_accept/</guid>
+      <guid>https://mixianghang.github.io/news/20201225_ndss21_accept/</guid>
       <description></description>
     </item>
     
     <item>
       <title>I will join SUNY Buffalo as a tenure-track assistant professor.</title>
-      <link>https://xianghang.me/news/20200901_join_suny_buffalo/</link>
+      <link>https://mixianghang.github.io/news/20200901_join_suny_buffalo/</link>
       <pubDate>Wed, 15 Apr 2020 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/news/20200901_join_suny_buffalo/</guid>
+      <guid>https://mixianghang.github.io/news/20200901_join_suny_buffalo/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Our work on Voice Assistant platforms has won CSAW&#39;19 Best Paper Award (3rd Place, 3 out of 80)</title>
-      <link>https://xianghang.me/news/20191116_csaw_best_paper/</link>
+      <link>https://mixianghang.github.io/news/20191116_csaw_best_paper/</link>
       <pubDate>Fri, 15 Nov 2019 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/news/20191116_csaw_best_paper/</guid>
+      <guid>https://mixianghang.github.io/news/20191116_csaw_best_paper/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Our security paper on Voice Assistant platforms has entered the finalist of CSAW&#39;19 Applied Research Competition</title>
-      <link>https://xianghang.me/news/20191015_csaw_finalist/</link>
+      <link>https://mixianghang.github.io/news/20191015_csaw_finalist/</link>
       <pubDate>Tue, 15 Oct 2019 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/news/20191015_csaw_finalist/</guid>
+      <guid>https://mixianghang.github.io/news/20191015_csaw_finalist/</guid>
       <description></description>
     </item>
     
     <item>
       <title>I joined Facebook as Research Scientist</title>
-      <link>https://xianghang.me/news/20190610_join_fb/</link>
+      <link>https://mixianghang.github.io/news/20190610_join_fb/</link>
       <pubDate>Mon, 10 Jun 2019 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/news/20190610_join_fb/</guid>
+      <guid>https://mixianghang.github.io/news/20190610_join_fb/</guid>
       <description></description>
     </item>
     
     <item>
       <title>I presented two papers on Oakland&#39;19</title>
-      <link>https://xianghang.me/news/20190520_present_sp_papers/</link>
+      <link>https://mixianghang.github.io/news/20190520_present_sp_papers/</link>
       <pubDate>Sat, 25 May 2019 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/news/20190520_present_sp_papers/</guid>
+      <guid>https://mixianghang.github.io/news/20190520_present_sp_papers/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Our paper on malicious domain takedowns won NDSS Distinguished Paper Award</title>
-      <link>https://xianghang.me/news/20190201_ndss_paper_award/</link>
+      <link>https://mixianghang.github.io/news/20190201_ndss_paper_award/</link>
       <pubDate>Fri, 01 Mar 2019 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/news/20190201_ndss_paper_award/</guid>
+      <guid>https://mixianghang.github.io/news/20190201_ndss_paper_award/</guid>
       <description></description>
     </item>
     

@@ -2,21 +2,21 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Ziming Zhao | Xianghang (Scott) Mi</title>
-    <link>https://xianghang.me/authors/ziming-zhao/</link>
-      <atom:link href="https://xianghang.me/authors/ziming-zhao/index.xml" rel="self" type="application/rss+xml" />
+    <link>https://mixianghang.github.io/authors/ziming-zhao/</link>
+      <atom:link href="https://mixianghang.github.io/authors/ziming-zhao/index.xml" rel="self" type="application/rss+xml" />
     <description>Ziming Zhao</description>
     <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Thu, 25 Jul 2024 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>https://xianghang.me/media/icon.gif</url>
+      <url>https://mixianghang.github.io/media/icon.gif</url>
       <title>Ziming Zhao</title>
-      <link>https://xianghang.me/authors/ziming-zhao/</link>
+      <link>https://mixianghang.github.io/authors/ziming-zhao/</link>
     </image>
     
     <item>
       <title>Command Hijacking on Voice-Controlled IoT in Amazon Alexa Platform</title>
-      <link>https://xianghang.me/publication/2024-asiaccs/</link>
+      <link>https://mixianghang.github.io/publication/2024-asiaccs/</link>
       <pubDate>Thu, 25 Jul 2024 00:00:00 +0000</pubDate>
-      <guid>https://xianghang.me/publication/2024-asiaccs/</guid>
+      <guid>https://mixianghang.github.io/publication/2024-asiaccs/</guid>
       <description></description>
     </item>
     

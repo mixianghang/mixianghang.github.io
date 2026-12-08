@@ -2,21 +2,21 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Introduction to CyberSecurity, Spring 2022, USTC | Xianghang (Scott) Mi</title>
-    <link>https://xianghang.me/courses/ustc_intro_cybersecurity/</link>
-      <atom:link href="https://xianghang.me/courses/ustc_intro_cybersecurity/index.xml" rel="self" type="application/rss+xml" />
+    <link>https://mixianghang.github.io/courses/ustc_intro_cybersecurity/</link>
+      <atom:link href="https://mixianghang.github.io/courses/ustc_intro_cybersecurity/index.xml" rel="self" type="application/rss+xml" />
     <description>Introduction to CyberSecurity, Spring 2022, USTC</description>
     <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Fri, 24 Dec 2021 00:00:00 +0000</lastBuildDate>
     <image>
-      <url>https://xianghang.me/media/icon.gif</url>
+      <url>https://mixianghang.github.io/media/icon.gif</url>
       <title>Introduction to CyberSecurity, Spring 2022, USTC</title>
-      <link>https://xianghang.me/courses/ustc_intro_cybersecurity/</link>
+      <link>https://mixianghang.github.io/courses/ustc_intro_cybersecurity/</link>
     </image>
     
     <item>
       <title>Schedule</title>
-      <link>https://xianghang.me/courses/ustc_intro_cybersecurity/schedule/</link>
+      <link>https://mixianghang.github.io/courses/ustc_intro_cybersecurity/schedule/</link>
       <pubDate>Sun, 05 May 2019 00:00:00 +0100</pubDate>
-      <guid>https://xianghang.me/courses/ustc_intro_cybersecurity/schedule/</guid>
+      <guid>https://mixianghang.github.io/courses/ustc_intro_cybersecurity/schedule/</guid>
       <description>&lt;p&gt;Below is the tentative schedule for Spring 2022.&lt;/p&gt;
 &lt;table&gt;
 &lt;thead&gt;
@@ -134,9 +134,9 @@
     
     <item>
       <title>Course Slides</title>
-      <link>https://xianghang.me/courses/ustc_intro_cybersecurity/slides/</link>
+      <link>https://mixianghang.github.io/courses/ustc_intro_cybersecurity/slides/</link>
       <pubDate>Sat, 05 Dec 2020 00:00:00 +0100</pubDate>
-      <guid>https://xianghang.me/courses/ustc_intro_cybersecurity/slides/</guid>
+      <guid>https://mixianghang.github.io/courses/ustc_intro_cybersecurity/slides/</guid>
       <description>&lt;p&gt;Available upon requests.&lt;/p&gt;
 </description>
     </item>

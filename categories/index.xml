@@ -2,14 +2,14 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Categories | Xianghang (Scott) Mi</title>
-    <link>https://xianghang.me/categories/</link>
-      <atom:link href="https://xianghang.me/categories/index.xml" rel="self" type="application/rss+xml" />
+    <link>https://mixianghang.github.io/categories/</link>
+      <atom:link href="https://mixianghang.github.io/categories/index.xml" rel="self" type="application/rss+xml" />
     <description>Categories</description>
     <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language>
     <image>
-      <url>https://xianghang.me/media/icon.gif</url>
+      <url>https://mixianghang.github.io/media/icon.gif</url>
       <title>Categories</title>
-      <link>https://xianghang.me/categories/</link>
+      <link>https://mixianghang.github.io/categories/</link>
     </image>
     
   </channel>
